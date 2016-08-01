@@ -3,6 +3,7 @@ Welcome to the VirtualReality wiki!
 ## Safety
 1. Before using the Gear VR headset, make sure you have an open space where you can turn 360 degrees.
 2. Don’t use the headset for more than 15 minutes without taking a break.
+3. Make sure you read all instructions on this page. 
 
 ## What's in the Case
 ### Items Included in this Case: (If not all of these items are not in the case, please contact [support](https://github.com/ideabase/VirtualReality/wiki/Support))
