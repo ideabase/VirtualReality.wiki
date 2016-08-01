@@ -5,18 +5,18 @@ Welcome to the VirtualReality wiki!
 2. Don’t use the headset for more than 15 minutes without taking a break.
 
 ## What's in the Case
-Items Included in this Case: (If not all of these items are not in the case, please let “Someone” know)
-Gear VR headset 
-Gear VR front cover 
-Samsung Galaxy S6 phone 
-Phone Charger 
-Headphones
-Theta S 360 Camera
-Camera Protective Sleeve 
-USB to Micro USB cable 
-Optional Accessories (available for checkout): 
-Tripod 
-External Microphone
+### Items Included in this Case: (If not all of these items are not in the case, please let “Someone” know)
+1. Gear VR headset 
+2. Gear VR front cover 
+3. Samsung Galaxy S6 phone 
+4. Phone Charger 
+5. Headphones
+6. Theta S 360 Camera
+7. Camera Protective Sleeve 
+8. USB to Micro USB cable 
+### Optional Accessories (available for checkout): 
+1. Tripod 
+2. External Microphone
 
 ## Connect
 Power on the phone by holding down the power button on the right side of the phone.
