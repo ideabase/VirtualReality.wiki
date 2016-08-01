@@ -4,6 +4,20 @@ Welcome to the Virtual-Reality- wiki!
 1. Before using the Gear VR headset, make sure you have an open space where you can turn 360 degrees.
 2. Don’t use the headset for more than 15 minutes without taking a break.
 
+## What's in the Case
+Items Included in this Case: (If not all of these items are not in the case, please let “Someone” know)
+Gear VR headset 
+Gear VR front cover 
+Samsung Galaxy S6 phone 
+Phone Charger 
+Headphones
+Theta S 360 Camera
+Camera Protective Sleeve 
+USB to Micro USB cable 
+Optional Accessories (available for checkout): 
+Tripod 
+External Microphone
+
 ## Connect
 Power on the phone by holding down the power button on the right side of the phone.
 Make sure the phone is unlocked by swiping on the screen in any direction and entering the passcode ####
