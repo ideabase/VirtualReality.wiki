@@ -1,5 +1,5 @@
 # Support Contact Information 
 
-Christopher Hallahan 
-Phone Number: 
-Email: 
+* Christopher Hallahan 
+* Phone Number: 
+* Email: 
