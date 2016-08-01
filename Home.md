@@ -14,6 +14,7 @@ Welcome to the VirtualReality wiki!
 6. Theta S 360 Camera
 7. Camera Protective Sleeve 
 8. USB to Micro USB cable 
+
 ### Optional Accessories (available for checkout): 
 1. Tripod 
 2. External Microphone
