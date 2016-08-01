@@ -1,1 +1,1 @@
-1. 
+# How to connect the phone to the Gear VR headset
