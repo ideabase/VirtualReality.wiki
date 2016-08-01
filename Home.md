@@ -5,7 +5,7 @@ Welcome to the VirtualReality wiki!
 2. Don’t use the headset for more than 15 minutes without taking a break.
 
 ## What's in the Case
-### Items Included in this Case: (If not all of these items are not in the case, please contact support)
+### Items Included in this Case: (If not all of these items are not in the case, please contact [Support](https://github.com/ideabase/VirtualReality/wiki/Support))
 1. Gear VR headset 
 2. Gear VR front cover 
 3. Samsung Galaxy S6 phone 
