@@ -1,5 +1,5 @@
-Welcome to the Virtual-Reality- wiki!
-# How to Connect and Use the VR Phone and Headset
+Welcome to the VirtualReality wiki!
+# How To Connect And Use The VR Phone And Headset
 ## Safety
 1. Before using the Gear VR headset, make sure you have an open space where you can turn 360 degrees.
 2. Don’t use the headset for more than 15 minutes without taking a break.
