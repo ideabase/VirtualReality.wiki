@@ -7,4 +7,5 @@
 5. Connect the phone to the port located on the device holder (left)
 6. Make sure the phone is facing inward toward the headset
 7. You will know this is done correctly when you hear the phone make a bell sound
-8. Then push the phone in so it is flat on the headset and use the the right-hand device holder to snap the phone in place
+8. Then push the phone in so it is flat on the headset and use the the right-hand device holder to snap the phone in place. 
+9. Now read the next set of instructions here: 
