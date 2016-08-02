@@ -6,7 +6,7 @@ Welcome to the VirtualReality wiki!
 3. If you plan on only using the Samsung phone and Gear VR headset, read the instructions starting with: [Connect](https://github.com/ideabase/VirtualReality/wiki/Connect).
 4. For instructions for the 360 camera please read: [360 Camera Instructions ](https://github.com/ideabase/VirtualReality/wiki/360-Camera-Instructions)
 ## What's in the Case
-### Items Included in this Case: (If not all of these items are not in the case, please contact [support](https://github.com/ideabase/VirtualReality/wiki/Support))
+### Items Included in this Case: (If not all of these items are not in the case, please contact [support](https://github.com/ideabase/VirtualReality/wiki/Support)
 1. Gear VR headset 
 2. Gear VR front cover 
 3. Samsung Galaxy S6 phone 
