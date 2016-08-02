@@ -5,3 +5,4 @@
 3. Above the touchpad is a back button. Use this to go back to the previous screen. 
 4. There are up and down buttons on the right side of the headset past the touchpad. Use these to adjust the volume on the device. 
 5. Once you begin using the software you will see a dot at the center of your screen. Use this like you would use a mouse on a computer.
+6. 
