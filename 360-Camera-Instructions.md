@@ -5,7 +5,7 @@
 4. Once you have powered on the camera and selected the right capture mode, you can take photos or videos by pressing the shutter button on the front of the camera. 
 5. For videos, press the shutter button once to start recording and twice to stop. 
 6. You can export these images to your computer by connecting the camera to your computer with the Micro USB to USB cable and selecting the images you want to import. 
-7. Once the desired images have been imported, they can be viewed using the Ricoh Theta desktop app. (theta360.com/en/support/download)
+7. Once the desired images have been imported, they can be viewed using the Ricoh Theta desktop app. ([theta360.com/en/support/download](theta360.com/en/support/download))
 
 ##Connecting to a Smartphone.
 1. Ensure the Ricoh Theta app is downloaded to the mobile device. 
@@ -20,4 +20,9 @@
 1. Ensure the 360fly app is downloaded to the smartphone you will be using. 
 2. Launch the app and follow the instructions to connect the camera to your mobile device. You may need to set up a profile within the 360 Fly app. 
 3. Captured images and video can most easily be exported to a computer by connecting via the included USB cable.
-4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. (360fly.com/director) 
+4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. ([360fly.com/director](360fly.com/director)) 
+
+#Editing 360 video. 
+Both cameras have native apps available to edit and view the video files. The output file from these apps will be ready to be uploaded to YouTube or Facebook. However, as with any video file, 360 video can be edited in programs such as Adobe Premiere and After Effects. In order to upload any video files that have been ran through these programs there are two things that always must be done. 
+1. The edited video file must be saved in exactly the same format as the original file.
+2. After the edited video file is encoded, metadata must be added to the file in order for it to be recognized by YouTube and Facebook. Google has made a tool that easily does this and can be downloaded [here](https://github.com/google/spatial-media/releases). 
