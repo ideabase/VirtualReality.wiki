@@ -1,7 +1,23 @@
-# How To Use The 360 Camera 
+# Using the Ricoh Theta S
 1. First, turn on the camera by pressing the power button (top button) on it’s side. The power button itself will light up blue and you will see other blue Icons light up on the front of the camera 
 2. You can turn on the wireless function by pressing the wireless button (middle button). You should see the wireless emblem start flashing on the front of the camera. 
 3. You can switch between the still image and video capture modes by pressing the capture mode button (bottom button) 
 4. Once you have powered on the camera and selected the right capture mode, you can take photos or videos by pressing the shutter button on the front of the camera. 
 5. For videos, press the shutter button once to start recording and twice to stop. 
 6. You can export these images to your computer by connecting the camera to your computer with the Micro USB to USB cable and selecting the images you want to import. 
+7. Once the desired images have been imported, they can be viewed using the Ricoh Theta desktop app. (theta360.com/en/support/download)
+
+##Connecting to a Smartphone.
+1. Ensure the Ricoh Theta app is downloaded to the mobile device. 
+2. Power on the Camera and ensure that the wireless function is turned on.
+3. Go to the Wi-Fi settings on your phone and search for the camera’s Wi-Fi. The camera network name will be the same as the SSID on the bottom of the camera (should be something like THETAXS00001017.OSC). The password will be the numbers following XS in the SSID (unless otherwise noted in the instructions that are with the camera). 
+4. Once connected the wireless light will stay blue. 
+
+
+
+#Using the 360 Fly 4k
+
+1. Ensure the 360fly app is downloaded to the smartphone you will be using. 
+2. Launch the app and follow the instructions to connect the camera to your mobile device. You may need to set up a profile within the 360 Fly app. 
+3. Captured images and video can most easily be exported to a computer by connecting via the included USB cable.
+4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. (360fly.com/director) 
