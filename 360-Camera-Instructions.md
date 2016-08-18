@@ -24,5 +24,6 @@
 
 #Editing 360 video. 
 Both cameras have native apps available to edit and view the video files. The output file from these apps will be ready to be uploaded to YouTube or Facebook. However, as with any video file, 360 video can be edited in programs such as Adobe Premiere and After Effects. In order to upload any video files that have been ran through these programs there are two things that always must be done. 
+
 1. The edited video file must be saved in exactly the same format as the original file.
 2. After the edited video file is encoded, metadata must be added to the file in order for it to be recognized by YouTube and Facebook. Google has made a tool that easily does this and can be downloaded [here](https://github.com/google/spatial-media/releases). 
