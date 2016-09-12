@@ -12,8 +12,13 @@
 
 To upload video using your computer, visit https://theta360.com/en/howto-youtube/ .
 
+## 360fly Camera
 
-# How To Watch Youtube And Facebook Videos In 360 Mode
+1.  Shoot video using the 360fly mobile app.
+2.  Go to the video library in the mobile app and select the video you'd like to upload.
+3.  TBD
+
+# How To Watch Youtube And Facebook Videos In 360 Mode Using VR Headset
 
 1. To use Facebook and Youtube inside Gear VR you need to launch the Samsung Internet application. 
 2. From there you can navigate to each website. Note: most videos will not actually play in VR like other videos on the from the oculus store. 
