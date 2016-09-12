@@ -1,4 +1,5 @@
-Welcome to the VirtualReality wiki!
+Welcome to the Virtual Reality Instructions!
+
 # How To Connect And Use The VR Phone And Headset
 ## Safety
 1. Before using the Gear VR headset, make sure you have an open space where you can turn 360 degrees.
