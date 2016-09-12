@@ -7,7 +7,7 @@
 3.  Under Not transferred, select the video you just shot.  This will download it to your device.
 4.  Important - under the Gear icon, choose Login and switch to a public WiFi network.  If you are connected to the camera itself, uploads will not work.
 4.  Click on App.  This will show you your library of videos and photos.  Choose the video you'd like to upload.
-5.  Tap the Share button in the upper right corner.  Select YouTube (or Facebook).
+5.  Tap the Share button in the upper right corner.  Select YouTube (or Facebook).  If you'd like to change which YouTube account you're uploading to, you must first open the YouTube app on the phone and sign in with that account.
 6.  Click Write
 
 To upload video using your computer, visit https://theta360.com/en/howto-youtube/ .
