@@ -12,11 +12,12 @@ Welcome to the Virtual Reality Instructions!
 1. Gear VR headset 
 2. Gear VR front cover 
 3. Samsung Galaxy S6 phone 
-4. Phone Charger 
+4. Phone Charger + Charging Brick 
 5. Headphones
 6. Theta S 360 Camera
 7. Camera Protective Sleeve 
-8. USB to Micro USB cable 
+8. USB to Micro USB cable for 360 Camera
+9. Cleaning Cloth
 
 ### Optional Accessories (available for checkout): 
 1. Tripod 
