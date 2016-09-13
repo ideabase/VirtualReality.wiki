@@ -8,7 +8,7 @@ Welcome to the Virtual Reality Instructions!
 4. For instructions for the 360 camera please read: [Use 360 Cameras](https://github.com/ideabase/VirtualReality/wiki/Use-360-Cameras)
 
 ## What's in the Case
-### Items Included in this Case: (If not all of these items are not in the case, please contact [support](https://github.com/ideabase/VirtualReality/wiki/Support))
+### Items Included in this Case: (If not all of these items are not in the case, please contact [support](https://github.com/ideabase/VirtualReality/wiki/Help-&-Support))
 1. Gear VR headset 
 2. Gear VR front cover 
 3. Samsung Galaxy S6 phone 
