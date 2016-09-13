@@ -23,7 +23,7 @@
 4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. ([360fly.com/director](360fly.com/director)) 
 
 #Editing 360 video. 
-You have several options for editing and sharing video.  Both cameras have smartphone apps with editing software directly on the smartphone.  This is the simplest (but least advanced) option.  Using the smartphone app, you can [share your video to Facebook and YouTube]().
+You have several options for editing and sharing video.  Both cameras have smartphone apps with editing software directly on the smartphone.  This is the simplest (but least advanced) option.  Using the smartphone app, you can [share your video to Facebook and YouTube](https://github.com/ideabase/VirtualReality/wiki/Upload-&-Watch-YouTube,-Facebook-and-360-Videos).
 
 Both cameras also have native computer apps available to edit and view the video files. The output file from these apps will be ready to be uploaded to YouTube or Facebook. However, as with any video file, 360 video can be edited in programs such as Adobe Premiere and After Effects. In order to upload any video files that have been ran through these programs there are two things that always must be done. 
 
