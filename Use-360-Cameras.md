@@ -18,9 +18,10 @@
 #Using the 360 Fly 4k
 
 1. Ensure the 360fly app is downloaded to the smartphone you will be using. 
-2. Launch the app and follow the instructions to connect the camera to your mobile device. You may need to set up a profile within the 360 Fly app. 
-3. Captured images and video can most easily be exported to a computer by connecting via the included USB cable.
-4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. ([360fly.com/director](360fly.com/director)) 
+2. Launch the app and follow the instructions to connect the camera to your mobile device. You may need to set up a profile within the 360 Fly app. The password (if asked) is "ideabase1910".
+3. Captured images and video can also easily be exported to a computer by connecting via the included USB cable.
+4. Once the desired images and video have been imported to the computer, they can be viewed and edited via the 360 Fly Desktop app. ([360fly.com/director](360fly.com/director))
+
 
 #Editing 360 video. 
 You have several options for editing and sharing video.  Both cameras have smartphone apps with editing software directly on the smartphone.  This is the simplest (but least advanced) option.  Using the smartphone app, you can [share your video to Facebook and YouTube](https://github.com/ideabase/VirtualReality/wiki/Upload-&-Watch-YouTube,-Facebook-and-360-Videos).
